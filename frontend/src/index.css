@@ -1,0 +1,86 @@
+:root {
+  --hero-bg: #0d6efd;
+  --hero-text: #ffffff;
+  --primary-light: #f0f7ff;
+  --primary-dark: #052c65;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  @apply bg-gray-50 text-gray-900;
+}
+
+.container {
+  max-width: 100%;
+  padding: 0 1.5rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@import '@fontsource/inter';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: theme('colors.primary.600');
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center font-medium rounded-xl transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500;
+}
+
+.btn-primary {
+  @apply btn px-6 py-2.5 text-white bg-primary-600 hover:bg-primary-700 shadow-md hover:shadow-lg;
+}
+
+.btn-secondary {
+  @apply btn px-6 py-2.5 text-primary-700 bg-white border border-primary-200 hover:bg-primary-50 hover:border-primary-300 shadow-sm hover:shadow-md;
+}
+
+.btn-sm {
+  @apply btn px-4 py-2 text-sm;
+}
+
+.card {
+  @apply bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 border border-gray-100;
+}
+
+.input {
+  @apply w-full px-4 py-2 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+}
